@@ -1,0 +1,198 @@
+body {
+    background: linear-gradient(to bottom, #000000, #180000, #1b1b1b, #222222, #1f1f1f);
+    color: #f1f2f6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.7);
+    border-bottom: 2px solid aqua;
+}
+
+footer {
+    border-top: 2px solid aqua;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+h1, h2 {
+    color: crimson;
+    text-align: center;
+}
+
+h2 {
+    color: aqua;
+    margin-bottom: 15px;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin: 0 10px;
+    font-weight: bold;
+    color: aqua;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: crimson;
+}
+
+section {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.6);
+    border-radius: 10px;
+    border: 2px solid #333;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #555;
+    text-align: center;
+    background: linear-gradient(to bottom, black, rgb(41, 38, 38));
+}
+
+th, td:hover a {
+    color: #25b5e0;
+}
+
+table tr:hover {
+    background-color: #444;
+    color: white;
+}
+
+table td a, table th a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+    transition: all 0.3s ease;
+}
+
+table td a:hover, table th a:hover {
+    background-color: rgb(0, 9, 131);
+    color: white;
+    border-radius: 3px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #000;
+    color: #fff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"], input[type="reset"], button {
+    background-color: #000;
+    color: aqua;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 10px;
+    border: 2px solid aqua;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover {
+    background-color: crimson;
+    color: white;
+}
+
+.IMG1 {
+    display: block;
+    margin: 10px auto;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.image-container, .image-container2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: auto;
+}
+
+.image-container img,
+.image-container2 img {
+    width: 120px;
+    height: auto;
+    border-radius: 5px;
+}
+
+video {
+    display: block;
+    margin: 10px auto;
+    max-width: 90%;
+    border: 2px solid #1e4871;
+    border-radius: 10px;
+    padding: 3px;
+}
+
+p a[href^="tel"],
+p a[href^="https://wa.me"],
+p a[href^="mailto:"],
+p a[href*="github.com"],
+p.phone, span.phone {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: aqua;
+    letter-spacing: 1px;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+p a[href^="tel"]:hover,
+p a[href^="https://wa.me"]:hover,
+p a[href^="mailto:"]:hover,
+p a[href*="github.com"]:hover,
+p.phone:hover, span.phone:hover {
+    background-color: aqua;
+    color: black;
+    transform: scale(1.05);
+}
+
+#contact p {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    section { padding: 15px; }
+    nav a { font-size: 1rem; }
+}
